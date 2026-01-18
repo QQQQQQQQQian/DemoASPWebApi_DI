@@ -13,7 +13,7 @@ builder.Services.AddControllers();
 //Repot sätts upp som en service med DI.
 builder.Services.AddScoped<IUserRepo, UserRepo>();
 
-var connString = "Data Source=localhost\\SQLEXPRESS; Initial Catalog=UserDB;Integrated Security=SSPI;TrustServerCertificate=True;";
+var connString = "Data Source=localhost;";
 
 //Här sätts EF upp med DI
 builder.Services.AddDbContext<UserContext>(options =>
